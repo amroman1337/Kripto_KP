@@ -1,0 +1,6 @@
+Проверка шифрования DES, TripleDES и DEAL
+
+файл содержит текст на русском и english
+Block ciphers process fixed-size byte blocks
+0123456789
+/// ## _^
