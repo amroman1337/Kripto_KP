@@ -1,1 +1,0 @@
-# Kripto_KP
